@@ -31,7 +31,7 @@ Use the token as `Authorization: Bearer <token>` on `/mcp` and the REST API.
 | Auth, eval token (`/api/eval/token`), seed (120 restaurants, 3,000 dishes) | Verified live against Supabase |
 | REST Commerce API, MCP server (8 tools at `/mcp`), guardrails, chat UI | Verified locally (`npm run dev`) with streaming chat, tool trace, and live cart |
 | Eval script (`npm run eval`) | Verified — 40/40 intents run, 0 errors, 0 constraint violations |
-| Deployment to Vercel | Pending final push |
+| Deployment to Vercel | Deployment to Vercel | Live at [https://twiggy-genie-mcp-fkoc.vercel.app](https://twiggy-genie-mcp-fkoc.vercel.app)|
 
 ## Eval results
 Run locally against the seeded Supabase database via `npm run eval`:
